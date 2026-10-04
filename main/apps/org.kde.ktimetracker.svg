@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="b" x1="511.51" x2="515.31" y1="983.01" y2="41.047" gradientTransform="translate(-16.058 3.667)scale(.11525)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#666"/>
+            <stop offset=".6" stop-color="#4d4d4d"/>
+            <stop offset="1" stop-color="#333"/>
+        </linearGradient>
+        <linearGradient id="a" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#e5e7eb"/>
+            <stop offset="1" stop-color="#d1d5db"/>
+        </linearGradient>
+        <radialGradient id="c" cx="118.51" cy="31.729" r="30" gradientTransform="matrix(0 -.8 -.8 0 57.385 126.808)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-opacity="0"/>
+            <stop offset=".84" stop-opacity=".15"/>
+            <stop offset="1" stop-opacity=".35"/>
+        </radialGradient>
+    </defs>
+    <linearGradient id="d" x1="-31.097" x2="-13.454" y1="213.99" y2="215.94" gradientTransform="matrix(.0736 -.42487 -.49446 -.06824 149.548 39.519)" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#e01b24"/>
+        <stop offset="1" stop-color="#3c3c3c" stop-opacity=".314"/>
+    </linearGradient>
+    <rect width="56" height="56" x="4" y="4" fill="url(#a)" rx="12"/>
+    <path fill="url(#b)" d="M32.002 56c13.254 0 24-10.746 24-24s-10.746-24-24-24-24 10.746-24 24 10.746 24 24 24" class="shp36"/>
+    <path fill="url(#c)" d="M8.002 32c0-13.254 10.746-24 24-24s24 10.746 24 24-10.746 24-24 24-24-10.746-24-24" class="shp36" style="stroke-width:1;transform-origin:32.002px 32px"/>
+    <path fill="url(#d)" d="M46.557 44.895a20.17 20.17 0 0 0 5.096-13.168L31.499 31.5z" style="stroke-width:1;transform-origin:41.576px 38.197px"/>
+    <path stroke="#f5f5f5" stroke-linecap="round" stroke-width="1.002" d="m32.003 32 14.455 12.492" style="stroke-width:1.002;fill:#fff;fill-opacity:.9;transform-origin:39.23px 38.245px"/>
+    <path fill-rule="evenodd" d="M32.999 30.944a.965.965 0 1 1-1.93.012l-.07-12.985a.965.965 0 1 1 1.93-.01z" color="#000" style="stroke-width:1;fill:#fff;fill-opacity:.9;transform-origin:32px 24.458px"/>
+    <path fill="#f5f5f5" d="M33.264 29.28c-2.093-.974-4.457.684-4.253 2.985a3 3 0 0 0 1.807 2.493c2.123.909 4.434-.821 4.16-3.114a3 3 0 0 0-1.714-2.364" style="stroke-width:1;transform-origin:32px 32px"/>
+    <path d="M32.002 30.988a1 1 0 1 0-.066 1.998 1 1 0 0 0 .066-1.998" style="stroke-width:1;fill:#3f3f3f;transform-origin:31.97px 31.988px"/>
+</svg>

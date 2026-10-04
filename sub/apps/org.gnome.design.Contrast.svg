@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="7.937" x2="7.937" y1="15.081" y2="1.852" gradientTransform="scale(3.7796)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#3f3a47"/>
+            <stop offset="1" stop-color="#57535f"/>
+        </linearGradient>
+        <linearGradient id="c" x1="11.999" x2="132" y1="229" y2="229" gradientTransform="translate(-74.017 -416.23)scale(2.493)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fefefe"/>
+            <stop offset=".106" stop-color="#848277"/>
+            <stop offset=".263" stop-color="#c2c1bb"/>
+            <stop offset=".498" stop-color="#c2c1bb"/>
+            <stop offset=".802" stop-color="#848277"/>
+            <stop offset=".896" stop-color="#7f7d72"/>
+            <stop offset="1" stop-color="#e0dfdc"/>
+        </linearGradient>
+        <linearGradient id="e" x1="127.95" x2="91.947" y1="224.05" y2="188.05" gradientTransform="translate(-95.998 -479.74)scale(2.6116)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#241f31"/>
+            <stop offset="1" stop-color="#3d3846"/>
+        </linearGradient>
+        <radialGradient id="d" cx="71.999" cy="211.21" r="60.001" gradientTransform="translate(-111.03 -524.81)scale(3.0071)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fdfdfd"/>
+            <stop offset="1" stop-color="#fdfdfd" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="b" width="1" height="1" x="0" y="0" style="color-interpolation-filters:sRGB">
+            <feColorMatrix result="color1" type="hueRotate" values="0"/>
+            <feColorMatrix result="color2" type="saturate" values="0"/>
+        </filter>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" fill="url(#a)" rx="30"/>
+    <g style="filter:url(#b)" transform="translate(6.33 5.896)scale(.40113)">
+        <g transform="translate(-8 -164)">
+            <ellipse cx="71.999" cy="229" fill="url(#c)" rx="60.001" ry="61" style="paint-order:normal"/>
+            <ellipse cx="71.999" cy="228" fill="#deddda" rx="60.001" ry="60" style="paint-order:normal"/>
+            <path d="M108.88 32.758a9.4 9.4 0 0 0-3.016 2.05l-.004-.005-9.699 9.7-6.06-6.063c-1.415-1.415-2.83 0-2.83 0l-4.489 4.488s-1.414 1.414 0 2.828l6.735 6.733L54.005 88c-3 4.5-1.5 9-6 13.5l4.5 4.5c4.5-4.5 10.583-2.951 13.5-6l35.512-35.512 6.722 6.722c1.415 1.414 2.829 0 2.829 0l4.488-4.488c1.414-1.414 0-2.828 0-2.828l-6.063-6.063 9.643-9.642.055-.055a9.4 9.4 0 0 0 1.845-2.592 60 60 0 0 0-12.156-12.785z" opacity=".309" style="paint-order:normal" transform="translate(0 148)"/>
+            <path fill="#3d3846" d="M72 284a56 56 0 0 1-48.497-28 56 56 0 0 1 0-56A56 56 0 0 1 72 172" style="paint-order:normal"/>
+            <path fill="#3d3846" d="M72 24a56 56 0 0 0-56.002 56A56 56 0 0 0 72 136a56 56 0 0 0 56-56 56 56 0 0 0-56-56m0 2.75A53.25 53.25 0 0 1 125.25 80 53.25 53.25 0 0 1 72 133.25 53.25 53.25 0 0 1 18.748 80 53.25 53.25 0 0 1 72 26.75" style="paint-order:normal" transform="translate(0 148)"/>
+            <ellipse cx="71.999" cy="228" fill="url(#d)" opacity=".236" rx="60.001" ry="60" style="paint-order:normal"/>
+            <path fill="#fff" d="M83.947 210.05 34 259.997c-4 6-2 12-8 18l6 6c6-6 14.111-3.934 18-8l49.947-49.947z" opacity=".6" style="paint-order:normal" transform="matrix(.75 0 0 .75 28.5 37)"/>
+            <path fill="none" stroke="#fff" stroke-linecap="round" stroke-width="6" d="M57 233.5 91.5 199" opacity=".6"/>
+            <path fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3" d="m57 231.16 34.5-34.5" opacity=".6"/>
+            <path fill="url(#e)" fill-rule="evenodd" d="M112.08 185.33a12.57 12.57 0 0 0-8.937 3.744l-.006-.006L90.206 202l-8.083-8.083c-1.885-1.885-3.771 0-3.771 0l-5.984 5.985s-1.886 1.885 0 3.77l33.94 33.942c1.886 1.885 3.772 0 3.772 0l5.984-5.984c1.886-1.886 0-3.772 0-3.772l-8.083-8.082 12.931-12.931-.002-.002a12.57 12.57 0 0 0 3.74-8.941c0-6.943-5.627-12.571-12.57-12.571z" color="#000" enable-background="accumulate" style="font-feature-settings:normal;font-variant-alternates:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal;isolation:auto;mix-blend-mode:normal;shape-padding:0;text-decoration-color:#000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-orientation:mixed;text-transform:none;white-space:normal" transform="matrix(.75 0 0 .75 28.5 37)"/>
+        </g>
+    </g>
+</svg>

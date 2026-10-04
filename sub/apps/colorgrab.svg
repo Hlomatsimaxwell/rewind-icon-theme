@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="400.32" x2="400.37" y1="545.86" y2="518.63" gradientTransform="translate(-740.493 -993.524)scale(1.92847)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#e2e2e2"/>
+            <stop offset="1" stop-color="#fff"/>
+        </linearGradient>
+        <linearGradient id="b" x1="384.66" x2="415.94" y1="531.64" y2="531.46" gradientTransform="translate(-695.14 -933.13)scale(1.81506)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ac92ec"/>
+            <stop offset=".137" stop-color="#64a9ff"/>
+            <stop offset=".268" stop-color="#4cdbb7"/>
+            <stop offset=".494" stop-color="#aee672"/>
+            <stop offset=".741" stop-color="#ffce53"/>
+            <stop offset=".93" stop-color="#fb6e51"/>
+            <stop offset="1" stop-color="#ed5565"/>
+        </linearGradient>
+        <linearGradient id="c" x1="32.001" x2="32.001" y1="16.48" y2="43.11" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#5d5d5d"/>
+            <stop offset="1" stop-color="#272727"/>
+        </linearGradient>
+    </defs>
+    <circle cx="32" cy="32" r="27" fill="url(#a)" stroke="url(#b)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.587" style="stroke-width:5.554"/>
+    <g color="#000">
+        <path d="M32.003 16.48a.45.45 0 0 0-.307.133l-7.356 7.356-.196.175c-4.339 4.339-4.339 11.373 0 15.712s11.373 4.339 15.712 0c4.34-4.338 4.341-11.372.004-15.712l-.266-.245-.035-.053-7.234-7.233a.46.46 0 0 0-.322-.133m.081 9.966a5.6 5.6 0 0 1 3.849 1.628 5.563 5.563 0 0 1 0 7.856 5.563 5.563 0 0 1-7.859 0 5.563 5.563 0 0 1 0-7.856 5.6 5.6 0 0 1 4.01-1.628" overflow="visible" style="isolation:auto;mix-blend-mode:normal;paint-order:fill markers;stroke-width:3.499;fill:url(#c)" transform="translate(-.445 1.291)scale(1.01388)"/>
+        <path d="M35.933 35.93a5.563 5.563 0 0 1-7.859 0 5.563 5.563 0 0 1 0-7.856 5.563 5.563 0 0 1 7.856 0 5.565 5.565 0 0 1 0 7.856z" opacity=".5" overflow="visible" style="isolation:auto;mix-blend-mode:normal;paint-order:fill markers;stroke-width:3.499;fill-opacity:.1" transform="translate(-.445 1.291)scale(1.01388)"/>
+    </g>
+</svg>

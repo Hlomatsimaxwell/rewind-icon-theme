@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f87171"/>
+            <stop offset="1" stop-color="#dc2626"/>
+        </linearGradient>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" rx="30" style="fill:url(#a)"/>
+    <path d="M28.423 15.27c-2.143 0-4.513.382-5.588 1.043-1.067.653-1.565 1.659-1.565 3.055v9.017c.008 1.645-3.932 2.459-4.77 2.46v2.385c2.626 0 4.77.87 4.77 2.532v8.57c0 1.531.491 2.673 1.49 3.354 1.007.689 3.382 1.027 5.663 1.043V46.27c-1.136-.018-3.521-.22-4.023-.595-.504-.377-.745-.907-.745-1.64V35.24c0-.731-.273-2.88-2.535-3.202v-.151c2.262-.346 2.535-2.082 2.535-3.129v-8.792c0-.732.241-1.197.745-1.565.512-.375 2.897-.625 4.023-.67zm7.154 0v2.46c1.125.045 3.51.295 4.023.67.504.368.745.833.745 1.565v8.793c0 1.047.273 2.782 2.535 3.13v.15c-2.262.322-2.535 2.471-2.535 3.202v8.795c0 .733-.241 1.263-.745 1.64-.502.375-2.887.577-4.023.595v2.46c2.281-.02 4.656-.355 5.663-1.045.999-.68 1.49-1.823 1.49-3.353v-8.569c0-1.664 2.144-2.533 4.77-2.534v-2.385c-.838 0-4.778-.815-4.77-2.459v-9.017c0-1.395-.498-2.402-1.564-3.055-1.076-.661-3.445-1.043-5.589-1.043" style="color:#000;font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:19px;line-height:125%;font-family:&quot;Open Sans&quot;;text-align:start;letter-spacing:0;word-spacing:0;writing-mode:lr-tb;text-anchor:start;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:srgb;color-interpolation-filters:linearrgb;fill:#fff;fill-rule:nonzero;stroke:none;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;fill-opacity:.9"/>
+</svg>

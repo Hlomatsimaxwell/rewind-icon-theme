@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <radialGradient id="a" cx="1.852" cy="0" r="7.409" gradientTransform="rotate(138.24 5.565 1.54)scale(4.11392 5.06652)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ff8100"/>
+            <stop offset="1" stop-color="#f69429" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="b" cx="1.852" cy="0" r="7.409" gradientTransform="rotate(-41.634 100.449 -35.295)scale(3.0601 4.87592)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#18bdd3"/>
+            <stop offset="1" stop-color="#2da8b8" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="c" cx="1.852" cy="0" r="7.409" gradientTransform="rotate(44.03 -59.514 21.485)scale(4.39443 5.63196)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#dcff00"/>
+            <stop offset="1" stop-color="#c4dc2b" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="d" cx="8.466" cy="1.058" r="7.409" gradientTransform="matrix(-5.264 0 0 -4.72392 73.627 6.058)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ff3386"/>
+            <stop offset="1" stop-color="#f566a0" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="e" cx="1.852" cy="0" r="7.409" gradientTransform="rotate(228.575 31.806 -8.026)scale(3.92355 6.12008)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ff29b0"/>
+            <stop offset="1" stop-color="#d462aa" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="f" cx="8.466" cy="1.058" r="7.409" gradientTransform="rotate(90 4 1.06)scale(3.77943 3.77928)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ffdb29"/>
+            <stop offset="1" stop-color="#f9da3e" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="g" cx="8.466" cy="1.058" r="7.409" gradientTransform="matrix(3.77943 0 0 3.77928 -2.94 53.056)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#53eb47"/>
+            <stop offset="1" stop-color="#72cb6b" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="h" cx="8.466" cy="1.058" r="7.409" gradientTransform="matrix(0 -4.99414 4.18421 0 52.628 71.34)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#34d7f4"/>
+            <stop offset="1" stop-color="#56c7d9" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="i" x1="32.001" x2="32.001" y1="16.48" y2="43.11" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#5d5d5d"/>
+            <stop offset="1" stop-color="#272727"/>
+        </linearGradient>
+    </defs>
+    <path fill="#fff" d="M57.058 14.059c.021-7.189-5.812-13.022-13.001-13.001H14.059C6.87 1.037 1.037 6.87 1.058 14.059v29.998c-.021 7.189 5.812 13.022 13.001 13.001h29.998c7.189.021 13.022-5.812 13.001-13.001z" style="stroke-width:3.779" transform="translate(2.942 2.942)"/>
+    <path fill="url(#a)" d="M1.058 44.057c-.021 7.189 5.812 13.022 13.001 13.001h29.998c7.189.021 13.022-5.812 13.001-13.001V14.059c.021-7.189-5.812-13.022-13.001-13.001H14.059C6.87 1.037 1.037 6.87 1.058 14.059z" style="stroke-width:3.779" transform="translate(2.942 2.942)"/>
+    <path fill="url(#b)" d="M57.058 14.059c.021-7.189-5.812-13.022-13.001-13.001H14.059C6.87 1.037 1.037 6.87 1.058 14.059v29.998c-.021 7.189 5.812 13.022 13.001 13.001h29.998c7.189.021 13.022-5.812 13.001-13.001z" style="stroke-width:3.779" transform="translate(2.942 2.942)"/>
+    <path fill="url(#c)" d="M44.057 57.058c7.189.021 13.022-5.812 13.001-13.001V14.059c.021-7.189-5.812-13.022-13.001-13.001H14.059C6.87 1.037 1.037 6.87 1.058 14.059v29.998c-.021 7.189 5.812 13.022 13.001 13.001z" style="stroke-width:3.779" transform="translate(2.942 2.942)"/>
+    <path fill="url(#d)" d="M14.059 1.058C6.87 1.037 1.037 6.87 1.058 14.059v29.998c-.021 7.189 5.812 13.022 13.001 13.001h29.998c7.189.021 13.022-5.812 13.001-13.001V14.059c.021-7.189-5.812-13.022-13.001-13.001z" style="stroke-width:3.779" transform="translate(2.942 2.942)"/>
+    <path fill="url(#e)" d="M14.059 1.058C6.87 1.037 1.037 6.87 1.058 14.059v29.998c-.021 7.189 5.812 13.022 13.001 13.001h29.998c7.189.021 13.022-5.812 13.001-13.001V14.059c.021-7.189-5.812-13.022-13.001-13.001z" style="stroke-width:3.779" transform="translate(2.942 2.942)"/>
+    <path fill="url(#f)" d="M1.058 44.057c-.021 7.189 5.812 13.022 13.001 13.001h29.998c7.189.021 13.022-5.812 13.001-13.001V14.059c.021-7.189-5.812-13.022-13.001-13.001H14.059C6.87 1.037 1.037 6.87 1.058 14.059z" style="stroke-width:3.779" transform="translate(2.942 2.942)"/>
+    <path fill="url(#g)" d="M44.057 57.058c7.189.021 13.022-5.812 13.001-13.001V14.059c.021-7.189-5.812-13.022-13.001-13.001H14.059C6.87 1.037 1.037 6.87 1.058 14.059v29.998c-.021 7.189 5.812 13.022 13.001 13.001z" style="stroke-width:3.779" transform="translate(2.942 2.942)"/>
+    <path fill="url(#h)" d="M57.058 14.059c.021-7.189-5.812-13.022-13.001-13.001H14.059C6.87 1.037 1.037 6.87 1.058 14.059v29.998c-.021 7.189 5.812 13.022 13.001 13.001h29.998c7.189.021 13.022-5.812 13.001-13.001z" style="stroke-width:3.779" transform="translate(2.942 2.942)"/>
+    <rect width="46" height="46" x="9" y="9" rx="8" ry="8" style="fill:#fff"/>
+    <g color="#000">
+        <path d="M32.003 16.48a.45.45 0 0 0-.307.133l-7.356 7.356-.196.175c-4.339 4.339-4.339 11.373 0 15.712s11.373 4.339 15.712 0c4.34-4.338 4.341-11.372.004-15.712l-.266-.245-.035-.053-7.234-7.233a.46.46 0 0 0-.322-.133m.081 9.966a5.6 5.6 0 0 1 3.849 1.628 5.563 5.563 0 0 1 0 7.856 5.563 5.563 0 0 1-7.859 0 5.563 5.563 0 0 1 0-7.856 5.6 5.6 0 0 1 4.01-1.628" overflow="visible" style="isolation:auto;mix-blend-mode:normal;paint-order:fill markers;stroke-width:3.499;fill:url(#i)" transform="translate(-.445 1.291)scale(1.01388)"/>
+        <path d="M35.933 35.93a5.563 5.563 0 0 1-7.859 0 5.563 5.563 0 0 1 0-7.856 5.563 5.563 0 0 1 7.856 0 5.565 5.565 0 0 1 0 7.856z" opacity=".5" overflow="visible" style="isolation:auto;mix-blend-mode:normal;paint-order:fill markers;stroke-width:3.499;fill-opacity:.1" transform="translate(-.445 1.291)scale(1.01388)"/>
+    </g>
+</svg>

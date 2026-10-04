@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="b" x1="273.64" x2="411.62" y1="74.198" y2="425.92" gradientTransform="matrix(.05275 0 0 .10274 5.374 3.233)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#b9e5ff" style="stop-opacity:.4"/>
+            <stop offset="1" style="stop-opacity:.8;stop-color:#fff"/>
+        </linearGradient>
+        <linearGradient id="a" x1="33.333" x2="33.333" y1="4.885" y2="56.55" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#66b8ff"/>
+            <stop offset="1" stop-color="#00507a"/>
+        </linearGradient>
+        <linearGradient id="d" x1="503.978" x2="503.978" y1="90.966" y2="639.87" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#7c6d67"/>
+            <stop offset="1" stop-color="#9ca3af"/>
+        </linearGradient>
+        <filter id="c" width="1.273" height="1.179" x="-.137" y="-.089" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.575"/>
+        </filter>
+    </defs>
+    <rect width="56" height="56" x="4" y="3.969" fill="url(#a)" rx="12"/>
+    <path fill="url(#b)" fill-opacity=".75" d="M28.493 49.843s-6.349-10.049-1.421-20.202c3.916-8.161 4.455-20.298 1.27-25.615-10.937.03-14.77-1.128-20.106 3.393-1.394 1.336-4.161 4.451-4.153 9.188.004 2.613.13 4.83 1.707 8.952 5.368 12.658 22.792 24.557 22.703 24.284"/>
+    <g fill-rule="evenodd" transform="translate(7.453 9.246)scale(.06322)">
+        <path d="M663.216 123.309c-29.554-24.857-211.464 205.094-220.823 223.132-28.416 39.364-93.313 209.473-117.369 292.644l7.784.394c-4.723-25.207 116.88-147.615 256.76-170.653.312-132.627 44.214-203.165 70.579-236.987 14.47.763 26.616-2.462 34.99-9.291 22.732-20.858 8.441-65.289-31.921-99.239" filter="url(#c)" style="opacity:.3"/>
+        <ellipse cx="765.44" cy="228.58" fill="#060000" stroke="#000" stroke-width="1pt" rx="81.317" transform="matrix(.54666 .45993 -.50891 .46677 319.96 -324.01)"/>
+        <path stroke="#323232" stroke-width="5.635" d="M355.635 638.458C373.834 637.046 448.81 467.2 589.4 444.05c.432-183.82 84.951-251.44 90.301-262.95-11.296-61.067-44.463-84.131-74.398-88.989-50.737-6.466-41.215 16.297-47.448 22.358-34.333 77.532-106.23 186.98-116.38 206.55-28.556 39.57-89.028 234.86-113.22 318.46z" style="fill:url(#d)"/>
+        <ellipse cx="145.62" cy="355.49" rx="9.688" transform="matrix(1.1557 .77322 -1.3252 2.2065 751.11 -543.82)"/>
+        <path stroke-width="1.739" d="m437.92 373.24-2.252-1.692c-2.59-1.946-89.455 226.06-102.86 266.91 13.32-43.073 91.705-247.25 105.11-265.22z" style="stroke:#000;fill:none"/>
+        <path d="M486.65 450.08c30.497-23.976 43.938-43.489 74.133-49.436-5.216-74.969 52.404-165.5 99.243-250.15l-8.435-15.22c-19.375 29.345-134.52 240.2-164.94 314.8z" style="fill-opacity:.9"/>
+    </g>
+</svg>

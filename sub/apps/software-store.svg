@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#67e8f9"/>
+            <stop offset="1" stop-color="#06b6d4"/>
+        </linearGradient>
+        <linearGradient id="c" x1="0" x2="1" y1="0" y2="0" gradientTransform="rotate(90 3 17.002)scale(3.001)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#000;stop-opacity:.5"/>
+            <stop offset="1" stop-color="#000;stop-opacity:0"/>
+        </linearGradient>
+        <linearGradient id="d" x1="0" x2="1" y1="0" y2="0" gradientTransform="rotate(90 15 29.003)scale(3.001)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#000;stop-opacity:.5"/>
+            <stop offset="1" stop-color="#000;stop-opacity:0"/>
+        </linearGradient>
+        <linearGradient id="b" x1="32" x2="32" y1="4" y2="32" gradientTransform="matrix(1.14286 0 0 1.0928 -4.571 -3.371)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" style="stop-opacity:0"/>
+            <stop offset="1" style="stop-opacity:.1"/>
+        </linearGradient>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" fill="url(#a)" rx="30"/>
+    <path d="M32 2c16.569 0 30 13.431 30 30q-.002 2.035-.264 4H2.265a30 30 0 0 1-.264-4c0-16.569 13.431-30 30-30Z" style="fill-opacity:1;stroke-width:2.286;stroke-linecap:round;stroke-linejoin:round;fill:url(#b)"/>
+    <circle cx="20" cy="15.3" r="3" style="fill:none;stroke:#fff;stroke-opacity:.25;stroke-width:.6px"/>
+    <circle cx="20" cy="15" r="3" style="fill:#00152d"/>
+    <circle cx="44" cy="15.3" r="3" style="fill:none;stroke:#fff;stroke-opacity:.25;stroke-width:.6px"/>
+    <circle cx="44" cy="15" r="3" style="fill:#00152d"/>
+    <path d="M20 14c-.55 0-1 .45-1 1v4c0 7.2 5.8 13.01 13 13.01 7.21 0 13-5.81 13-13.01v-4c0-.55-.45-1-1-1-.55.01-1 .45-1 1v4.03C43 25.05 38.05 30 32.02 30h-.04C25.96 30 21 25.05 21 19.03V15c0-.55-.45-1-1-1" style="fill:none;fill-rule:nonzero;stroke:#000;stroke-opacity:.1;stroke-width:.6px"/>
+    <path d="M20 14c-.55 0-1 .45-1 1v3h2v-3c0-.55-.45-1-1-1" style="fill:url(#c);fill-rule:nonzero"/>
+    <path d="M44 14c-.55 0-1 .45-1 1v3h2v-3c0-.55-.45-1-1-1" style="fill:url(#d);fill-rule:nonzero"/>
+    <path d="M20 14c-.55 0-1 .45-1 1v4c0 7.2 5.8 13.01 13 13.01 7.21 0 13-5.81 13-13.01v-4c0-.55-.45-1-1-1-.55.01-1 .45-1 1v4.03C43 25.05 38.05 30 32.02 30h-.04C25.96 30 21 25.05 21 19.03V15c0-.55-.45-1-1-1" style="fill:#fff;fill-rule:nonzero"/>
+</svg>

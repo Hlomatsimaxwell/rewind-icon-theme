@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="b" x1="57.225" x2="75.912" y1="58.159" y2="58.159" gradientTransform="matrix(.71284 0 0 .53286 -14.141 1.01)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f8fcfc" stop-opacity="0"/>
+            <stop offset=".496" stop-color="#fff" stop-opacity=".287"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="c" x1="1.323" x2="14.552" y1="8.466" y2="8.466" gradientTransform="matrix(2.7645 0 0 3.7795 1.074 .032)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#48a6b7" stop-opacity=".4"/>
+            <stop offset=".6" stop-color="#48a6b7" stop-opacity=".4"/>
+            <stop offset="1" stop-color="#e6e6e6" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="a" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f3f4f6"/>
+            <stop offset="1" stop-color="#cbd5e1"/>
+        </linearGradient>
+    </defs>
+    <rect width="56" height="56" x="4" y="4" fill="url(#a)" rx="12"/>
+    <rect width="50" height="50" x="7" y="7" fill="#2a273f" rx="11"/>
+    <g transform="translate(0 2.387)">
+        <ellipse cx="24.347" cy="37.175" fill="#f6c177" rx="3.054" ry="3.15" transform="rotate(-15.524 -.023 .002)skewX(-1.033)"/>
+        <path fill="#eb6f92" d="M31.411 37.02a6.278 4.518 76.618 0 0 2.222 8.595l4.19 3.442 1.968-5.153a6.278 4.518 76.618 0 0-2.222-8.593 6.278 4.518 76.618 0 0-6.158 1.709m7.815-3.809a6.07 4.672 4.132 0 0 8.566.562l4.484-3.017-4.082-3.579a6.07 4.672 4.132 0 0-8.564-.561 6.07 4.672 4.132 0 0-.404 6.595m-1.394-9.323a4.521 6.273 15.856 0 0 2.616-8.475l-1.728-5.244-4.344 3.23a4.521 6.273 15.856 0 0-2.615 8.473 4.521 6.273 15.856 0 0 6.07 2.016zm-8.652-1.126a6.15 4.612 39.052 0 0-6.983-5.174l-5.345.102 1.638 5.275a6.15 4.612 39.052 0 0 6.982 5.172 6.15 4.612 39.052 0 0 3.707-5.375zm-3.662 8.291a4.607 6.157 49.085 0 0-6.82 5.401l-1.476 5.327 5.345-.075a4.607 6.157 49.085 0 0 6.82-5.4 4.607 6.157 49.085 0 0-3.869-5.252z"/>
+        <path fill="#8c4257" d="M37.989 10.181v4.322h4.17V10.18zm0 8.645v4.309h-4.17v4.322h4.17v.013h12.509v4.31h4.169v-4.322h-4.169v-4.31h-8.339v-4.322zM50.498 31.78h-4.17v4.322h4.17zm-16.678-.013v4.323h4.17v-4.323zm4.17 4.323v8.645h-4.17v4.322h8.34V36.09z"/>
+        <path fill="#eb6f92" d="M33.82 10.169v12.967h4.17v-4.308h4.17v-4.323h-4.17v-4.336zm4.17 17.29v8.631h-4.17v8.645h4.17v-8.632h8.338V31.78h4.17v-4.322h-8.339z"/>
+        <path fill="#f6c177" d="M33.82 27.458h4.17v4.322h-4.17z"/>
+    </g>
+    <path fill="url(#b)" d="M26.652 4.025h13.32v55.95h-13.32z"/>
+    <path fill="#fff" d="M32.812 4.025h.999v55.95h-.999z"/>
+    <rect width="40.961" height="56" x="4" y="4" fill="url(#c)" rx="13.002" ry="13.002"/>
+</svg>

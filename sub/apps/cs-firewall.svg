@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="16" x2="16" y1="30" y2="2" gradientTransform="scale(2)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#923b26"/>
+            <stop offset="1" stop-color="#c17b6e"/>
+        </linearGradient>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" rx="30" style="fill:url(#a)"/>
+    <path d="M24.5 8.428h15V2.945q1.088.28 2.143.638v4.845h8.916a30 30 0 0 1 2.437 2.144h-2.782v12.856h10.543q.315 1.056.552 2.144h-2.525v12.856h2.525a30 30 0 0 1-.552 2.144H50.214v12.856h2.782a30 30 0 0 1-2.437 2.144h-8.916v4.845q-1.055.358-2.143.638v-5.483h-15v5.483q-1.088-.28-2.143-.638v-4.845h-8.916a30 30 0 0 1-2.437-2.144h2.782V40.572H3.243a29 29 0 0 1-.552-2.144h2.525V25.572H2.691q.238-1.088.552-2.144h10.543V10.572h-2.782a30 30 0 0 1 2.437-2.144h8.916V3.583a30 30 0 0 1 2.143-.638Zm-8.572 15h15V10.572h-15Zm17.144 0h15V10.572h-15Zm-25.715 15h15V25.572h-15Zm17.143 0h15V25.572h-15Zm17.143 0h15V25.572h-15Zm-25.715 15h15V40.572h-15Zm17.144 0h15V40.572h-15Z" style="opacity:.5;fill:#fff;stroke-width:.881914;stroke-linecap:square;stroke-linejoin:round"/>
+</svg>

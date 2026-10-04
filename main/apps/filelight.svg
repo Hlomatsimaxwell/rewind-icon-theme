@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="16" x2="16" y1="30" y2="2" gradientTransform="scale(2)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#eaebed"/>
+            <stop offset="1" stop-color="#f9fafa"/>
+        </linearGradient>
+        <linearGradient id="b" x1="8" x2="8" y1="13" y2="3" gradientTransform="scale(4)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#454545"/>
+            <stop offset="1" stop-color="#5d5d5d"/>
+        </linearGradient>
+        <linearGradient id="c" x1="8" x2="8" y1="12" y2="4" gradientTransform="scale(4)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#81868a"/>
+            <stop offset="1" stop-color="#a7aaad"/>
+        </linearGradient>
+        <linearGradient id="d" x1="8" x2="8" y1="10" y2="6" gradientTransform="matrix(5.5 0 0 5.5 -12 -12)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#1b8f71"/>
+            <stop offset="1" stop-color="#42c9a1"/>
+        </linearGradient>
+    </defs>
+    <rect width="56" height="56" x="4" y="4" fill="url(#a)" rx="12"/>
+    <path d="M32 12a20 20 0 0 0-20 20h20zm0 20v20a20 20 0 0 0 20-20z" style="fill:url(#b);fill-opacity:1;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"/>
+    <path d="M32 16a16 16 0 0 0-16 16 16 16 0 0 0 16 16 16 16 0 0 0 16-16H32Z" style="fill:url(#c);fill-opacity:1;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"/>
+    <circle cx="32" cy="32" r="11" style="fill:url(#d);fill-opacity:1;stroke-width:3.66667;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"/>
+    <circle cx="32" cy="32" r="6" style="fill:#fff;fill-opacity:1;stroke-width:1.99999;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"/>
+</svg>

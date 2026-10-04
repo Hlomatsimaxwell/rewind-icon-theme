@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="7.937" x2="7.937" y1="15.081" y2="1.852" gradientTransform="scale(3.7796)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f1efeb"/>
+            <stop offset="1" stop-color="#fdfcfc"/>
+        </linearGradient>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" rx="30" style="fill:url(#a)"/>
+    <rect width="12" height="35" x="26" y="15" fill="#006dad" rx="6"/>
+    <rect width="10" height="17" x="12" y="24" fill="#006dad" rx="5"/>
+    <rect width="10" height="17" x="42" y="24" fill="#006dad" rx="5"/>
+    <path fill="#b4b4b4" d="M9 20h4v2H9Zm11 0h5v2h-5Zm20 0h4v2h-4Zm11 0h5v2h-5ZM10 46h12v2H10Zm13 6h18v2H23Zm17-6h5v2h-5Zm11 0h3v2h-3Zm4.218-33H8.782q.418-.51.856-1h44.723q.44.49.856 1Z" style="paint-order:stroke fill markers"/>
+    <circle cx="22.25" cy="9.5" r="1.5" fill="#4d4d4d" style="paint-order:stroke fill markers"/>
+    <circle cx="32" cy="9.5" r="1.5" fill="#4d4d4d" style="paint-order:stroke fill markers"/>
+    <circle cx="41.75" cy="9.5" r="1.5" fill="#4d4d4d" style="paint-order:stroke fill markers"/>
+</svg>

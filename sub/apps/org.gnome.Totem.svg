@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+    <circle cx="31.999" cy="32" r="30" fill="url(#a)"/>
+    <circle cx="32.02" cy="32.044" r="30.001"/>
+    <path fill="#fff" d="M10.787 10.787a29.934 29.934 0 0 0 0 42.426c.119.119.242.23.362.345-11.4-11.775-11.288-30.43.345-42.065S41.784-.25 53.56 11.148c-.116-.12-.227-.243-.345-.362a29.934 29.934 0 0 0-42.426 0z" filter="url(#b)" opacity=".35"/>
+    <g stroke-linecap="round" stroke-linejoin="round" opacity=".25">
+        <path fill="url(#c)" d="M56.279 14.381a47.96 47.96 0 0 0-41.9 41.9A30 30 0 0 0 31.986 62h.025a30 30 0 0 0 29.986-29.99v-.02a30 30 0 0 0-5.718-17.609"/>
+        <path fill="url(#d)" d="M61.551 26.83A35.17 35.17 0 0 0 26.83 61.551a30 30 0 0 0 5.158.45h.022a30 30 0 0 0 29.988-29.99v-.02a30 30 0 0 0-.448-5.16z"/>
+        <path fill="url(#e)" d="M60.531 41.268a20.784 20.784 0 0 0-19.264 19.266 30 30 0 0 0 19.264-19.266"/>
+    </g>
+    <path fill="#fff" d="M37.435 61.526c5.772-1.063 11.297-3.831 15.779-8.313s7.25-10.007 8.313-15.779c-1.592 5.434-4.606 10.657-9.02 15.072s-9.639 7.428-15.072 9.02" filter="url(#f)" opacity=".35"/>
+    <defs>
+        <radialGradient id="c" cx="50" cy="59" r="30" gradientTransform="translate(-17.938 -32.325)scale(1.5987)" gradientUnits="userSpaceOnUse" href="#g"/>
+        <radialGradient id="g" cx="0" cy="0" r="1" gradientTransform="rotate(90 17 94)scale(26)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f8e45c" stop-opacity="0"/>
+            <stop offset="1" stop-color="#f8e45c"/>
+        </radialGradient>
+        <radialGradient id="d" cx="50" cy="59" r="30" gradientTransform="translate(3.378 -7.172)scale(1.1724)" gradientUnits="userSpaceOnUse" href="#g"/>
+        <radialGradient id="e" cx="50" cy="59" r="30" gradientTransform="translate(27.359 21.125)scale(.69278)" gradientUnits="userSpaceOnUse" href="#g"/>
+        <filter id="f" width="1.059" height="1.059" x="-.03" y="-.03" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation=".298"/>
+        </filter>
+        <filter id="b" width="1.028" height="1.028" x="-.014" y="-.014" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation=".298"/>
+        </filter>
+        <filter id="h" width="1.309" height="1.28" x="-.155" y="-.14" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.804"/>
+        </filter>
+        <linearGradient id="a" x1="31.999" x2="31.999" y1="-80.151" y2="-10.317" gradientTransform="matrix(1 0 0 .99997 4.648 83.511)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#1c71d8"/>
+            <stop offset=".525" stop-color="#c061cb"/>
+            <stop offset="1" stop-color="#ffa348"/>
+        </linearGradient>
+    </defs>
+    <path fill="#000" d="M24.996 2.828a30 30 0 0 0-3.033.9A1 1 0 0 1 22 4v4a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1v-.719a30 30 0 0 0-3 2.358v8.36a2 2 0 0 1-2 2H4.504a30 30 0 0 0-1.418 4H10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4.504a30 30 0 0 0 2.117 4H10a2 2 0 0 1 2 2v4.362a30 30 0 0 0 13 6.81V3a3 3 0 0 0-.004-.172M16 14h5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 11h5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 11h5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 11h5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1" opacity=".25" style="mix-blend-mode:multiply"/>
+    <path fill="#000" fill-rule="evenodd" d="M25.781 18A4.67 4.67 0 0 0 21 22.655v21.571c0 3.584 3.895 5.826 7.003 4.034L46.67 37.481a4.675 4.675 0 0 0 0-8.087L28.003 18.622A4.7 4.7 0 0 0 25.78 18z" filter="url(#h)" opacity=".1" style="mix-blend-mode:multiply"/>
+    <path fill="#fff" fill-rule="evenodd" d="M25.781 16.555A4.67 4.67 0 0 0 21 21.21v21.571c0 3.584 3.895 5.826 7.003 4.034L46.67 36.036a4.675 4.675 0 0 0 0-8.087L28.003 17.177a4.7 4.7 0 0 0-2.222-.622"/>
+</svg>

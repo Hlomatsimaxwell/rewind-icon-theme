@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+    <rect width="56" height="56" x="4" y="4" ry="12" style="stroke-width:2;fill:url(#a)"/>
+    <path stroke="url(#b)" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M32.5 48V16m0 0L18 30.504M32.5 16 47 30.504"/>
+    <path stroke="url(#c)" stroke-linecap="round" stroke-linejoin="round" d="m26 40 2.222-3 2.445 3 2.444-3 2.445 3L38 37"/>
+    <defs>
+        <linearGradient id="b" x1="32.5" x2="32.5" y1="20.5" y2="49.5" gradientUnits="userSpaceOnUse">
+            <stop offset=".163" stop-color="#3dfaa3"/>
+            <stop offset="1" stop-color="#209e64"/>
+        </linearGradient>
+        <linearGradient id="c" x1="32" x2="32" y1="30" y2="48" gradientUnits="userSpaceOnUse">
+            <stop offset=".423" stop-color="#ffb04b"/>
+            <stop offset=".861" stop-color="#b9751e"/>
+        </linearGradient>
+        <linearGradient id="a" x1="16" x2="16" y1="30" y2="2" gradientTransform="matrix(2 0 0 2 .005 .003)" gradientUnits="userSpaceOnUse" href="#d"/>
+        <linearGradient id="d">
+            <stop offset="0" stop-color="#272727"/>
+            <stop offset="1" stop-color="#5d5d5d"/>
+        </linearGradient>
+    </defs>
+</svg>

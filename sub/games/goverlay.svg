@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="d" x1="73.818" x2="96.962" y1="15.88" y2="34.255" gradientTransform="translate(-52.937 3.415)scale(.93343)" gradientUnits="userSpaceOnUse">
+            <stop offset="0"/>
+            <stop offset="1" stop-color="gray"/>
+        </linearGradient>
+        <linearGradient id="e" x1="13.722" x2="38.275" y1="17.001" y2="36.495" gradientTransform="translate(3.893 3.28)scale(.87985)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#cbcbcb"/>
+            <stop offset="1" stop-color="#fff"/>
+        </linearGradient>
+        <linearGradient id="a" x1="16" x2="16" y1="30" y2="2" gradientTransform="scale(2)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#272727"/>
+            <stop offset="1" stop-color="#5d5d5d"/>
+        </linearGradient>
+        <linearGradient id="b" x1="46.47" x2="32" y1="45.29" y2="33" gradientTransform="translate(3.893 3.28)scale(.87985)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fff"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="c" x1="46.47" x2="32" y1="45.29" y2="33" gradientTransform="translate(9.112 8.593)scale(.87985)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fff"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" rx="30" style="stroke-width:2;fill:url(#a)"/>
+    <rect width="25.463" height="21.628" x="19.318" y="21.501" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.024" ry="2" style="stroke-width:3.541;stroke:url(#b)"/>
+    <rect width="25.463" height="21.628" x="24.537" y="26.814" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.024" ry="2" style="stroke-width:3.541;stroke:url(#c)"/>
+    <rect width="25.463" height="21.628" x="14" y="16" fill="url(#d)" stroke="url(#e)" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.024" ry="2" style="stroke-width:3.541"/>
+</svg>

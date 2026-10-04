@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="b" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#41bbff"/>
+            <stop offset="1" stop-color="#0091f9"/>
+        </linearGradient>
+        <clipPath id="c">
+            <path d="M0-5h64v64H0z" style="stroke-width:1"/>
+        </clipPath>
+        <filter id="a" width="100%" height="100%" x="0%" y="0%">
+            <feColorMatrix color-interpolation-filters="sRGB" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+        </filter>
+        <mask id="d">
+            <g filter="url(#a)" transform="translate(0 -5)">
+                <path fill-opacity=".15" d="M-6.4-6.4h76.8v76.8H-6.4z"/>
+            </g>
+        </mask>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" fill="url(#b)" rx="30"/>
+    <path fill="#a6d3ff" d="M15 32h34a5 5 0 0 1 5 5v5.996a5 5 0 0 1-5 5H15a5 5 0 0 1-5-5V37a5 5 0 0 1 5-5m0 0" style="stroke-width:1"/>
+    <path d="M14.996 36H21a2 2 0 0 1 2 2v6.004A2 2 0 0 1 21 46h-6.004A2 2 0 0 1 13 44.004V38c0-1.105.895-2 1.996-2M29 36h6.004c1.101 0 2 .895 2 2v6.004a2 2 0 0 1-2 1.996H29a2 2 0 0 1-2-1.996V38c0-1.105.898-2 2-2m14 0h6.004c1.101 0 1.996.895 1.996 2v6.004A1.996 1.996 0 0 1 49.004 46H43c-1.105 0-2-.895-2-1.996V38a2 2 0 0 1 2-2m0 0" clip-path="url(#c)" mask="url(#d)" style="stroke-width:1"/>
+    <path d="M14.996 35H21a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-6.004A2 2 0 0 1 13 43v-6c0-1.105.895-2 1.996-2M29 35h6.004c1.101 0 2 .895 2 2v6c0 1.105-.899 2-2 2H29c-1.102 0-2-.895-2-2v-6c0-1.105.898-2 2-2m14 0h6.004c1.101 0 1.996.895 1.996 2v6c0 1.105-.895 2-1.996 2H43a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2m0 0" style="fill:#fff;stroke-width:1"/>
+</svg>

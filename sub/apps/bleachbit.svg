@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="c" x1="48.625" x2="14.693" y1="34.754" y2="29.004" gradientTransform="matrix(.88611 .1476 .1823 -.87105 -4.706 51.846)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#be123c"/>
+            <stop offset="1" stop-color="#eb5184" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="b" x1="32" x2="32" y1="2" y2="62" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f095cf"/>
+            <stop offset="1" stop-color="#ec5d8a"/>
+        </linearGradient>
+        <linearGradient id="f" x1="40.549" x2="40.549" y1="3.436" y2="46.874" gradientTransform="matrix(.9428 0 0 -.88396 -.485 57.037)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#222"/>
+            <stop offset="1" stop-color="#555"/>
+        </linearGradient>
+        <clipPath id="d">
+            <path d="M-.485 5.305h60.339V61.88H-.485z" style="stroke-width:.913"/>
+        </clipPath>
+        <filter id="a" width="100%" height="100%" x="0%" y="0%">
+            <feColorMatrix color-interpolation-filters="sRGB" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+        </filter>
+        <mask id="e">
+            <g filter="url(#a)" transform="matrix(.9428 0 0 .88398 -.485 5.305)">
+                <path fill-opacity=".35" d="M-6.4-6.4h76.8v76.8H-6.4z"/>
+            </g>
+        </mask>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" fill="url(#b)" rx="30"/>
+    <path fill="url(#c)" d="M17.723 49.343 8 16.067c11.989-3.091 28.017-4.781 38.47-.465l-8.726 32.799" clip-path="url(#d)" mask="url(#e)" style="stroke-width:.913"/>
+    <path d="m27.623 52.87-.003.005-.007.008-.01.015-.014.021c-.006.011-.043.075-.064.132a1 1 0 0 0-.036.158q-.003.03.006.085a.7.7 0 0 0 .204.469c.042.056.09.104.143.135a.6.6 0 0 0 .191.067.83.83 0 0 0 .539-.021.3.3 0 0 0 .082-.029 1 1 0 0 0 .138-.095 1 1 0 0 0 .085-.089l.024-.031 10.411-12.474-1.744 6.589a.71.71 0 0 0 .394.822.815.815 0 0 0 .946-.163l2.019-2.148a.7.7 0 0 0 .172-.308l6.879-26.162a.7.7 0 0 0 .014-.279l-.519-3.35c-.054-.345-.36-.607-.731-.624-.372-.017-.705.215-.794.554L41.563 32.72c-.805 1.164-13.53 19.563-13.941 20.148z" style="stroke-linecap:round;stroke-linejoin:round;stroke-width:1.508;fill:url(#f)"/>
+</svg>

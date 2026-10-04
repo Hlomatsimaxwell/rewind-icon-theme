@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path d="m6 11 5.5-7 5.5 7h-4v8h-3v-8z" style="opacity:.2;fill:none;stroke:#009;stroke-width:2;stroke-linejoin:round" transform="translate(1 1)"/>
+    <path d="m6 11 5.5-7 5.5 7h-4v8h-3v-8z" style="stroke:#000;stroke-width:2;stroke-linejoin:round;fill:none;stroke-opacity:.8"/>
+    <path d="m6 11 5.5-7 5.5 7h-4v8h-3v-8z" style="fill:#fff"/>
+    <circle id="hot" cx="11.5" cy="4" r="1" style="fill:red"/>
+</svg>

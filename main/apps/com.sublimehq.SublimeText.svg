@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" image-rendering="optimizeSpeed" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="b" x1="20.308" x2="45.272" y1="23.514" y2="23.514" gradientTransform="translate(-5.423 -3.84)scale(1.14128)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f59e0b"/>
+            <stop offset="1" stop-color="#fbbf24"/>
+        </linearGradient>
+        <linearGradient id="a" x1="16" x2="16" y1="30" y2="2" gradientTransform="matrix(2 0 0 2 .005 .003)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#404040"/>
+            <stop offset="1" stop-color="#5d5d5d"/>
+        </linearGradient>
+    </defs>
+    <rect width="56" height="56" x="4" y="4" rx="12" style="stroke-width:2;fill:url(#a)"/>
+    <path d="M46.25 32.1c0-.43-.32-.69-.72-.56l-27.06 8.58c-.4.13-.72.58-.72 1.01v8.78c0 .43.32.68.72.56l27.06-8.59c.39-.12.72-.57.72-1.01z" style="stroke-width:1.14;fill:#f59e0b;fill-opacity:.9"/>
+    <path fill="#ff9800" d="M17.75 31.87c0 .43.32.88.72 1.01l27.06 8.58c.4.13.72-.12.72-.56v-8.77c0-.43-.32-.88-.72-1.01l-27.06-8.59c-.4-.12-.72.13-.72.56z" style="stroke-width:1.14;opacity:.9"/>
+    <path d="M17.75 31.87c0 .43.32.88.72 1.01l27.06 8.58c.4.13.72-.12.72-.56v-8.77c0-.43-.32-.88-.72-1.01l-27.06-8.59c-.4-.12-.72.13-.72.56z" style="stroke-width:1.14;fill:#f59e0b"/>
+    <path fill="url(#b)" d="M46.25 14.09c0-.43-.32-.68-.72-.56l-27.06 8.58c-.4.13-.72.58-.72 1.02v8.77c0 .44.32.69.72.56l27.06-8.58c.39-.13.72-.58.72-1.01z" style="stroke-width:1.14"/>
+</svg>

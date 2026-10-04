@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f3f4f6"/>
+            <stop offset="1" stop-color="#cbd5e1"/>
+        </linearGradient>
+        <linearGradient id="b" x1="95.889" x2="95.172" y1="17.085" y2="48.949" gradientTransform="matrix(1.08029 0 0 1.07542 -59.122 -2.413)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#5da624" style="stop-opacity:.7"/>
+            <stop offset="1" stop-color="#6ba63f"/>
+        </linearGradient>
+        <linearGradient id="c" x1="74.341" x2="74.032" y1="15.186" y2="49.356" gradientTransform="matrix(1.08029 0 0 1.07542 -59.122 -2.413)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#336df5" style="stop-opacity:.7"/>
+            <stop offset="1" stop-color="#42afe6"/>
+        </linearGradient>
+        <linearGradient id="d" x1="76.747" x2="91.891" y1="32" y2="32" gradientTransform="matrix(1.08029 0 0 1.07542 -59.122 -2.413)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#63c644"/>
+            <stop offset="1" stop-color="#96ca6b" stop-opacity=".982"/>
+        </linearGradient>
+    </defs>
+    <rect width="56" height="56" x="4" y="4" fill="url(#a)" rx="12"/>
+    <path fill="url(#b)" d="m47.5 20.78-8.45-7.02v36.48l8.45-7.02z" style="stroke-width:1.41"/>
+    <path fill="url(#c)" d="m16.5 20.78 8.45-7.02v36.48l-8.45-7.02z" style="stroke-width:1.41"/>
+    <path fill="url(#d)" d="M24.95 13.76c-1.71 4.89-1.39 9.89 0 14.97l14.09 21.51c.91-4.91 1.95-9.82 0-14.73z" style="stroke-width:1.41"/>
+    <path fill="#569e41" d="M39.04 35.51v14.73l6.35-5.26z" style="stroke-width:1.19"/>
+    <path fill="#5db54e" d="m24.95 13.76-6.35 5.27 6.35 9.7z" style="stroke-width:1.19"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" style="-webkit-print-color-adjust:exact" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="16" x2="16" y1="30" y2="2" gradientTransform="scale(2)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#0091f9"/>
+            <stop offset="1" stop-color="#41bbff"/>
+        </linearGradient>
+        <linearGradient id="b" x1="32" x2="32" y1="14.055" y2="49.945" gradientTransform="translate(.795 3.295)scale(.97517)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fff"/>
+            <stop offset="1" style="stop-color:#fff;stop-opacity:.9"/>
+        </linearGradient>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" fill="url(#a)" rx="30"/>
+    <path fill-rule="evenodd" d="M46.338 17.429a1.4 1.4 0 0 0-1.033-.428H18.731a1.33 1.33 0 0 0-1.035.428c-.276.27-.43.638-.433 1.023v17.524c0 1.281.26 2.605.776 3.888.518 1.28 1.123 2.436 1.9 3.418a19 19 0 0 0 2.717 2.906c1.034.94 2.027 1.753 2.932 2.351.864.599 1.857 1.197 2.806 1.751.949.557 1.638.941 2.028 1.112.388.214.732.341.949.471.172.084.389.127.605.127a1.4 1.4 0 0 0 .601-.127c.26-.087.561-.257.994-.471.388-.213 1.079-.555 2.028-1.112a62 62 0 0 0 2.802-1.751 29 29 0 0 0 2.935-2.351c1.035-.941 1.94-1.881 2.717-2.906a15.3 15.3 0 0 0 1.897-3.418c.507-1.234.768-2.555.778-3.888V18.452c.043-.341-.085-.724-.39-1.023m-3.406 18.716c0 6.369-10.915 11.838-10.915 11.838V20.762h10.915z" clip-rule="evenodd" style="fill:url(#b)"/>
+</svg>

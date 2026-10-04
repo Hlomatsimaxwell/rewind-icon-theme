@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="33.719" x2="33.719" y1="4.783" y2="60.08" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#84609a"/>
+            <stop offset="1" stop-color="#433354"/>
+        </linearGradient>
+    </defs>
+    <rect width="56" height="56" x="4" y="4" fill="url(#a)" rx="12"/>
+    <path d="M16 4h32c6.627 0 12 5.373 12 12H4C4 9.373 9.373 4 16 4" style="stroke-width:1;fill:#fff;fill-opacity:.9"/>
+    <path fill="#f5f5f5" d="M20.27 22.817v7.637H7.36c-.658 0-1.293.568-1.293 1.273h51.651c0-.677-.603-1.273-1.289-1.273H43.513v-7.637h-1.291v7.637H21.563v-7.637zM6.066 41.909c0 .617.657 1.273 1.293 1.273h49.069c.702 0 1.289-.603 1.289-1.273z"/>
+    <path d="m17.207 4 2.456 6.022h6.925L24.131 4zm13.204 0 2.459 6.022h6.924L37.337 4zm13.206 0 2.458 6.022H53l-2.314-5.667A12.2 12.2 0 0 0 48.283 4zm-32.308.94c-2.024.843-3.84 2.211-5.297 3.993l.444 1.09h6.925z" style="fill-opacity:.8;stroke-width:1.113"/>
+    <path d="M13.381 9.981 10.925 16H4l2.456-6.019zm13.207 0L24.132 16h-6.925l2.455-6.019zm13.205 0L37.337 16h-6.925l2.458-6.019zm13.207 0L50.543 16h-6.924l2.456-6.019zm5.888.966A12 12 0 0 1 60 16h-3.175z" style="fill-opacity:.9;stroke-width:1.113"/>
+</svg>

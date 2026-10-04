@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="16" x2="16" y1="30" y2="2" gradientTransform="translate(-2.286 -2.286)scale(2.14286)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ffb251"/>
+            <stop offset="1" stop-color="#ffde75"/>
+        </linearGradient>
+        <linearGradient id="b" x1="16" x2="16" y1="16" y2="2" gradientTransform="translate(-2.286 -2.286)scale(2.14286)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#2bb1dd"/>
+            <stop offset="1" stop-color="#6fcae8"/>
+        </linearGradient>
+        <linearGradient id="c" x1="16" x2="16" y1="30" y2="2" gradientTransform="translate(-2.286 -2.286)scale(2.14286)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#3fa23c"/>
+            <stop offset="1" stop-color="#7fc877"/>
+        </linearGradient>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" rx="30" style="stroke-width:2.143;fill:url(#a)"/>
+    <path d="M32 32 19.143 14.857 32 2c16.569 0 30 13.431 30 30z" style="fill:url(#b);stroke-width:2.143"/>
+    <path d="M32 32 10.787 53.213C5.358 47.784 2 40.284 2 32 2 15.431 15.431 2 32 2z" style="fill:url(#c);stroke-width:2.143"/>
+</svg>

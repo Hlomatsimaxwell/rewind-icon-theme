@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+    <path id="a" fill="#888" fill-opacity="1" stroke-width=".29" d="M8.114 4.299a.27.27 0 0 1-.27.269.27.27 0 0 1-.268-.269.27.27 0 0 1 .269-.269.27.27 0 0 1 .269.269"/>
+    <use id="b" width="744.094" height="1052.362" x="0" y="0" fill="#888" fill-opacity="1" href="#a" transform="translate(-.97 .503)scale(1.05865)"/>
+    <use id="c" width="744.094" height="1052.362" x="0" y="0" fill="#888" fill-opacity="1" href="#b" transform="translate(0 -1.472)"/>
+    <use id="d" width="744.094" height="1052.362" x="0" y="0" fill="#888" fill-opacity="1" href="#b" transform="translate(-3.684 -1.325)scale(1.37627)"/>
+    <use id="e" width="744.094" height="1052.362" x="0" y="0" fill="#888" fill-opacity="1" href="#c" transform="translate(-3.906 -1.947)scale(1.37627)"/>
+    <path id="f" fill="#888" fill-opacity="1" stroke-width=".423" d="M6.165 4.3a.39.39 0 0 1-.391.391.39.39 0 0 1-.392-.391.39.39 0 0 1 .392-.392.39.39 0 0 1 .391.392"/>
+    <use id="g" width="744.094" height="1052.362" x="0" y="0" fill="#888" fill-opacity="1" href="#d" transform="translate(-4.516 -2.16)scale(1.50123)"/>
+    <use id="h" width="744.094" height="1052.362" x="0" y="0" fill="#888" fill-opacity="1" href="#e" transform="translate(-4.6 -2.11)scale(1.50123)"/>
+    <use id="i" width="744.094" height="1052.362" x="0" y="0" fill="#888" fill-opacity="1" href="#f" transform="translate(-4.434 -2.154)scale(1.50123)"/>
+    <use width="744.094" height="1052.362" fill="#888" href="#g" transform="translate(-4.53 -1.93)scale(1.48564)"/>
+    <use width="744.094" height="1052.362" fill="#888" href="#h" transform="translate(-4.393 -1.888)scale(1.48564)"/>
+    <use width="744.094" height="1052.362" fill="#888" href="#i" transform="translate(-4.36 -2.09)scale(1.48564)"/>
+    <use id="j" width="744.094" height="1052.362" x="0" y="0" fill="#888" fill-opacity="1" href="#a" transform="translate(-2.824 -.869)"/>
+    <use width="744.094" height="1052.362" fill="#888" href="#j" transform="translate(.299 1.792)"/>
+    <use id="k" width="744.094" height="1052.362" x="0" y="0" fill="#888" fill-opacity="1" href="#e" transform="translate(-3.15)"/>
+    <use width="744.094" height="1052.362" fill="#888" href="#k" transform="translate(.461 2.743)"/>
+    <use width="744.094" height="1052.362" fill="#888" href="#b" transform="translate(-.49 -.696)"/>
+    <rect width="2" height="2" x="10" y="3" fill="#888" fill-rule="evenodd" rx=".99" ry=".99"/>
+    <rect width="2" height="1" x="10" y="4" fill="#888" fill-rule="evenodd" rx="0" ry="0"/>
+    <path fill="#888" d="M9.25 6 8.5 7h5l-.75-1Zm-1.5 2L7 9v5l8 1V9l-.75-1ZM8 10h6v3H8Z"/>
+</svg>

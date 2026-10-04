@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+    <g fill="#888" color="#000">
+        <path d="m665.97 220.97-1.576 1.576c.325.394.603.827.838 1.285l1.8-1.8zm-3.71 3.71-3.759 3.759-3.123-3.123a4 4 0 0 0-.377 1.683c0 .024.005.045.006.069l3.494 3.492 4.409-4.406a4 4 0 0 0-.65-1.473z" style="font-feature-settings:normal;font-variant-alternates:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal;isolation:auto;mix-blend-mode:normal;shape-padding:0;text-decoration-color:#000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-orientation:mixed;text-transform:none;white-space:normal" transform="translate(-652 -220)"/>
+        <path d="M659 221c-3.31 0-6 2.69-6 6s2.69 6 6 6a5.97 5.97 0 0 0 3.871-1.422l3.275 3.276.708-.708-3.276-3.275A5.97 5.97 0 0 0 665 227c0-3.31-2.69-6-6-6m0 1a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5" style="font-feature-settings:normal;font-variant-alternates:normal;font-variant-caps:normal;font-variant-ligatures:none;font-variant-numeric:normal;font-variant-position:normal;isolation:auto;mix-blend-mode:normal;shape-padding:0;text-decoration-color:#000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-transform:none;white-space:normal" transform="translate(-652 -220)"/>
+    </g>
+</svg>

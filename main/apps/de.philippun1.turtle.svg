@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="7.937" x2="7.937" y1="15.081" y2="1.852" gradientTransform="translate(66.69 10.032)scale(3.7795)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#26a269"/>
+            <stop offset="1" stop-color="#57e389"/>
+        </linearGradient>
+        <linearGradient id="c" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" style="stop-color:#fff;stop-opacity:.3"/>
+            <stop offset="1" style="stop-opacity:.1"/>
+        </linearGradient>
+        <clipPath id="b">
+            <rect width="56" height="56" x="70.689" y="14" fill="url(#a)" stroke-width="3.78" rx="13.002" ry="13.002"/>
+        </clipPath>
+    </defs>
+    <g stroke-width=".5" clip-path="url(#b)" style="transform-origin:66.689px 10px" transform="translate(-66.689 -10)">
+        <path fill="#57e389" d="M108.25 43h-20l-10-19 10-19h20l10 19z" style="transform-origin:66.689px 10px"/>
+        <path fill="#26a269" d="M78.249 62h-20l-10-19 10-19h20l10 19z" style="transform-origin:66.689px 10px"/>
+        <path fill="#33d17a" d="M108.25 81h-20l-10-19 10-19h20l10 19z" style="transform-origin:66.689px 10px"/>
+        <path fill="#26a269" d="M138.25 62h-20l-10-19 10-19h20l10 19z" style="transform-origin:66.689px 10px"/>
+        <path fill="#2ec27e" d="M81.149 29.51 58.249 24l-10-19 10-19h20l10 19zM138.25 24l-22.566 4.875L108.25 5l10-19h20l10 19zm-60.001 76h-20l-10-19 10-19 26.832-13 3.168 32zm60.001 0h-20l-10-19 3.145-32 26.854 13 10 19z" style="transform-origin:66.689px 10px"/>
+    </g>
+    <rect width="56" height="56" x="4" y="4" rx="12" style="fill:url(#c);stroke-width:1"/>
+    <g fill="#1c8053">
+        <path d="M31.598 14a4 4 0 1 0 0 8 4 4 0 0 0 0-8m21 12a4 4 0 0 0-4 4q.003.367.077.729L30.599 44.5l2 3 18.254-13.906c.542.266 1.14.404 1.746.406a4 4 0 0 0 0-8z" style="transform-origin:0 0"/>
+        <path d="M35.598 46a4 4 0 1 1-8 0 4 4 0 0 1 8 0" style="transform-origin:0 0"/>
+        <path d="M29.598 60V46h4v14zm0-14V18h4v28z" style="transform-origin:0 0"/>
+    </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="b" x1="16" x2="16" y1="34.667" y2="-2.667" gradientTransform="matrix(1.5 0 0 1.5 8 8)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#adb2b9"/>
+            <stop offset="1" stop-color="#e0e2e4"/>
+        </linearGradient>
+        <linearGradient id="c" x1="32" x2="32" y1="60" y2="4" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#454545"/>
+            <stop offset="1" stop-color="#787878"/>
+        </linearGradient>
+        <linearGradient id="a" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#e5e7eb"/>
+            <stop offset="1" stop-color="#d1d5db"/>
+        </linearGradient>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" fill="url(#a)" rx="30"/>
+    <circle cx="32" cy="32" r="24" style="opacity:1;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:#737980"/>
+    <rect width="2" height="18" x="31" y="16" rx="1" style="fill:#fff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"/>
+    <rect width="2" height="15" x="-1" y="-58.842" rx="1" style="opacity:.6;fill:#fff;fill-opacity:1;stroke-width:4;stroke-linecap:round;stroke-linejoin:round" transform="rotate(135)"/>
+    <circle cx="32" cy="32" r="3" style="fill:url(#b);fill-opacity:1;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"/>
+    <circle cx="32" cy="32" r="1" style="opacity:1;fill:url(#c)"/>
+</svg>

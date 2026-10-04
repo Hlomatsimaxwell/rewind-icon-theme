@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f3f4f6"/>
+            <stop offset="1" stop-color="#fae8ff"/>
+        </linearGradient>
+        <linearGradient id="c" x1="-12.632" x2="1173.045" y1="1195.555" y2="-107.328" gradientTransform="translate(134.135 154.992)scale(.29132)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" style="stop-color:#6d4aff"/>
+            <stop offset=".359" style="stop-color:#ae8cff"/>
+            <stop offset="1" style="stop-color:#f8ccff"/>
+        </linearGradient>
+        <radialGradient id="b" cx="169.056" cy="788.929" r="1" gradientTransform="rotate(243.924 -118569.533 265690.828)scale(398.47537 619.94218)" gradientUnits="userSpaceOnUse">
+            <stop offset=".556" style="stop-color:#ff62c0;stop-opacity:0"/>
+            <stop offset=".994" style="stop-color:#ff62c0"/>
+        </radialGradient>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" rx="30" style="fill:url(#a)"/>
+    <g style="display:inline">
+        <path d="M134.135 183.862V351.4c116.679 42.606 377.14-36.504 217.557-196.087H162.713c-15.79-.03-28.578 12.76-28.578 28.549" class="st0" style="fill:#6851f6;stroke-width:.2913194" transform="matrix(.13029 0 0 -.13029 -3.476 67.025)"/>
+        <path d="M134.135 183.862V351.4c116.679 42.606 377.14-36.504 217.557-196.087H162.713c-15.79-.03-28.578 12.76-28.578 28.549" class="st1" style="fill:url(#b);stroke-width:.2913194" transform="matrix(.13029 0 0 -.13029 -3.476 67.025)"/>
+        <path d="M264.354 360.955h117.519c15.79 0 28.578-12.789 28.578-28.578V183.89c0-15.79-12.789-28.578-28.578-28.578h-30.181v149.126c0 12.323-10.021 22.315-22.373 22.228l-108.226-.612a22.23 22.23 0 0 0-13.021 4.108l-24.093 17.13a22.2 22.2 0 0 1-12.876 4.107h-36.968v3.99c0 15.79 12.789 28.58 28.578 28.58h53.603a25.3 25.3 0 0 0 15.032-4.924l17.945-13.168a25.45 25.45 0 0 1 15.061-4.923" style="clip-rule:evenodd;fill:url(#c);fill-rule:evenodd;stroke-width:.2913194" transform="matrix(.13029 0 0 -.13029 -3.476 67.025)"/>
+    </g>
+</svg>

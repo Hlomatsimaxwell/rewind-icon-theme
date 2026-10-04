@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 1024 1024" image-rendering="optimizeSpeed" viewBox="0 0 64 64">
+    <defs>
+        <filter id="d" width="1.12" height="1.12" x="-.06" y="-.06" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation=".15"/>
+        </filter>
+        <filter id="c" width="1.12" height="1.12" x="-.06" y="-.06" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation=".15"/>
+        </filter>
+        <filter id="b" width="1.12" height="1.12" x="-.06" y="-.06" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation=".15"/>
+        </filter>
+        <linearGradient id="a" x1="7.937" x2="7.937" y1="15.081" y2="1.852" gradientTransform="scale(3.7796)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#dc2626"/>
+            <stop offset="1" stop-color="#f87171"/>
+        </linearGradient>
+    </defs>
+    <rect width="56" height="56" x="4" y="3.969" fill="url(#a)" rx="12"/>
+    <rect width="32" height="32" x="16" y="16" rx="2.667" style="paint-order:normal;fill:#333"/>
+    <g stroke-width="1.5" transform="rotate(-90)">
+        <circle cx="-42" cy="41" r="3" filter="url(#b)" opacity=".15" style="paint-order:normal"/>
+        <circle cx="-42" cy="32" r="3" filter="url(#c)" opacity=".15" style="paint-order:normal"/>
+        <circle cx="-42" cy="22.407" r="3" filter="url(#d)" opacity=".15" style="paint-order:normal"/>
+    </g>
+    <rect width="26" height="18" x="19" y="19" fill="#202020" rx="1" style="paint-order:normal"/>
+    <path d="M21 20h5v16h-5zm8 10h6v6h-6z" style="paint-order:normal;fill:#22c55e"/>
+    <path d="M38 26h5v10h-5z" style="paint-order:normal;fill:#2dd4bf"/>
+    <circle cx="-42" cy="32" r="3" style="paint-order:normal;stroke-width:1.5;fill:#a2a2a2" transform="rotate(-90)"/>
+    <circle cx="-42" cy="22.407" r="3" style="paint-order:normal;stroke-width:1.5;fill:#a2a2a2" transform="rotate(-90)"/>
+    <circle cx="-42" cy="41" r="3" style="paint-order:normal;stroke-width:1.5;fill:#a2a2a2" transform="rotate(-90)"/>
+</svg>

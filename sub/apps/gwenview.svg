@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="16" x2="16" y1="30" y2="2" gradientTransform="scale(2)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fbb0e3"/>
+            <stop offset="1" stop-color="#f9d9f0"/>
+        </linearGradient>
+        <linearGradient id="b" x1="16" x2="16" y1="24" y2="8" gradientTransform="scale(2)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#d35297"/>
+            <stop offset="1" stop-color="#de7fb2"/>
+        </linearGradient>
+        <linearGradient id="c" x1="16" x2="16" y1="22" y2="10" gradientTransform="scale(2)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#eaebed"/>
+            <stop offset="1" stop-color="#f9fafa"/>
+        </linearGradient>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" rx="30" style="fill:url(#a)"/>
+    <path d="M32 16c-12.15 0-21.04 8.767-22 16 .96 7.233 9.85 16 22 16s21.04-8.767 22-16c-.96-7.233-9.85-16-22-16" style="fill:url(#b);fill-opacity:1;stroke-width:1.87617;stroke-linecap:round;stroke-linejoin:round"/>
+    <circle cx="32" cy="32" r="12" style="fill:url(#c);fill-opacity:1;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+    <path d="M36 24a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-8 4-5.152 8A10 10 0 0 0 32 42a10 10 0 0 0 9.152-6H38l-3-4-3 3z" style="opacity:.2;fill:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+</svg>

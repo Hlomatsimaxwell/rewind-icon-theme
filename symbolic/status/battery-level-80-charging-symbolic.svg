@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16">
+    <path class="success" fill="#6b6" fill-opacity=".35" d="M2.5 5H10v6H2.5a.5.5 0 0 1-.5-.5v-5a.5.5 0 0 1 .5-.5"/>
+    <path fill="#888" fill-rule="evenodd" d="M0 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1h.002a2 2 0 0 1 0 4H14v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1h10a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1" clip-rule="evenodd"/>
+    <path fill="#888" d="M9 7H7V5L5 9h2v2z"/>
+</svg>

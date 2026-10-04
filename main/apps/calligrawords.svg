@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="b" x1="27" x2="43" y1="13" y2="48" gradientTransform="translate(1 -1.176)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#bdc3c7"/>
+            <stop offset="1" stop-color="#7f8c8d"/>
+        </linearGradient>
+        <linearGradient id="c" x1="7.673" x2="6.615" y1="16.272" y2="13.626" gradientTransform="matrix(3.77953 0 0 4.31946 1 -7.429)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#18222a"/>
+            <stop offset="1" stop-color="#566069"/>
+        </linearGradient>
+        <linearGradient id="d" x1="12.435" x2="12.435" y1="13.494" y2="11.906" gradientTransform="matrix(3.09234 0 0 2.51969 6 18)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f39c12"/>
+            <stop offset="1" stop-color="#f5ab35"/>
+        </linearGradient>
+        <linearGradient id="a" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#e5e7eb"/>
+            <stop offset="1" stop-color="#d1d5db"/>
+        </linearGradient>
+    </defs>
+    <rect width="56" height="56" x="4" y="4" fill="url(#a)" rx="12"/>
+    <path d="M32 12a4 4 0 0 0-4 4 4 4 0 0 0 1.438 3.063C27.064 30.753 22 36 22 36s3.77 6.04 4 12h14c.23-5.96 4-12 4-12s-5.064-5.246-7.437-16.937A4 4 0 0 0 38 16a4 4 0 0 0-4-4v20.176A3 3 0 0 1 36 35a3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 2-2.812V20Z" style="fill:url(#b);fill-opacity:1;stroke-width:.821676;stroke-linecap:round;stroke-linejoin:round"/>
+    <path d="M26 52h14v8H26z" style="fill:url(#c);fill-opacity:1;stroke-width:.591118;stroke-linecap:round;stroke-linejoin:round"/>
+    <rect width="18" height="4" x="24" y="48" rx="2" style="fill:url(#d);fill-opacity:1;stroke-width:.49549;stroke-linecap:round;stroke-linejoin:round"/>
+</svg>

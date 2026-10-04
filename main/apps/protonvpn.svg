@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f3f4f6"/>
+            <stop offset="1" stop-color="#cffafe"/>
+        </linearGradient>
+        <linearGradient id="b" x1="759.677" x2="219.425" y1="79.312" y2="1003.199" gradientTransform="translate(129.951 126.841)scale(.32061)" gradientUnits="userSpaceOnUse">
+            <stop offset=".066" style="stop-color:#abffef"/>
+            <stop offset=".45" style="stop-color:#cac9ff"/>
+            <stop offset="1" style="stop-color:#6d4aff"/>
+        </linearGradient>
+        <linearGradient id="c" x1="536.602" x2="292.939" y1="1113.179" y2="64.084" gradientTransform="translate(129.951 126.841)scale(.32061)" gradientUnits="userSpaceOnUse">
+            <stop offset=".48" style="stop-color:#24ecc6;stop-opacity:0"/>
+            <stop offset=".994" style="stop-color:#24ecc6"/>
+        </linearGradient>
+    </defs>
+    <rect width="56" height="56" x="4" y="4" rx="12" style="fill:url(#a)"/>
+    <g style="display:inline">
+        <path d="m230.752 160.538 10.164-18.436c1.827-3.27 4.103-6.027 6.764-8.24 12.6-10.58 32.767-8.688 42.642 6.349l111.156 169.411c11.799 17.955.513 42.065-20.84 44.501l-218.497 25.072c-23.309 2.694-39.884-22.09-28.567-42.609l.866-1.571c79.771-57.65 96.312-82.92 96.312-174.477" style="fill:url(#b);stroke-width:.32061255" transform="matrix(.13029 0 0 -.13029 -1.928 66.43)"/>
+        <path d="m134.44 335.015 96.312-174.478c3.463-6.316 12.408-6.668 16.415-.673l9.875 14.845 74.927 114.073c6.573 9.972.32 23.341-11.542 24.72z" style="clip-rule:evenodd;fill:#6851f6;fill-rule:evenodd;stroke-width:.32061255" transform="matrix(.13029 0 0 -.13029 -1.928 66.43)"/>
+        <path d="m134.44 335.015 96.312-174.478c3.463-6.316 12.408-6.668 16.415-.673l9.875 14.845 74.927 114.073c6.573 9.972.32 23.341-11.542 24.72z" style="clip-rule:evenodd;fill:url(#c);fill-rule:evenodd;stroke-width:.32061255" transform="matrix(.13029 0 0 -.13029 -1.928 66.43)"/>
+    </g>
+</svg>

@@ -1,0 +1,5 @@
+# Name 					Fill     Stroke   Shadow   Handedness
+xcur  					#F2F2F2  #0D0D0D  #000000  right
+xcur-dark  			#0D0D0D  #F2F2F2  #000000  right
+#xcur-rtl   		#F2F2F2  #0D0D0D  #000000  left
+#xcur-dark-rtl	#0D0D0D  #F2F2F2  #000000  left

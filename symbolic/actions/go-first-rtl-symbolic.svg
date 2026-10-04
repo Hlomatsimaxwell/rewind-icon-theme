@@ -1,0 +1,6 @@
+<svg viewBox="0 0 16 16">
+    <g fill="#888" transform="rotate(90 8 8)">
+        <path d="M14.363 12.363 8 6l-6.363 6.363.707.707L8 7.414l5.656 5.656z"/>
+        <circle cx="8" cy="4" r="1"/>
+    </g>
+</svg>

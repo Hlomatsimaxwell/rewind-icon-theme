@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="d" x1="23" x2="23" y1="18" y2="9" gradientTransform="scale(2)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#c61423"/>
+            <stop offset="1" stop-color="#dc2b41"/>
+        </linearGradient>
+        <linearGradient id="c" x1="9" x2="18" y1="14" y2="23" gradientTransform="scale(2)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#4d4d4d"/>
+            <stop offset="1" stop-color="#232629"/>
+        </linearGradient>
+        <linearGradient id="a" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#9ba6b0"/>
+            <stop offset="1" stop-color="#657481"/>
+        </linearGradient>
+        <linearGradient id="b" x1="16" x2="16" y1="4" y2="56" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fff"/>
+            <stop offset="1" style="stop-color:#fff;stop-opacity:.5"/>
+        </linearGradient>
+    </defs>
+    <rect width="56" height="56" x="4" y="4" fill="url(#a)" rx="12"/>
+    <circle cx="32" cy="32" r="24" style="fill:url(#b)"/>
+    <path d="M33 12h-2V8h2ZM12 31v2H8v-2Zm44 0v2h-4v-2ZM33 56h-2v-4h2Z" style="fill-opacity:.5"/>
+    <g stroke-width="1.054">
+        <path fill="url(#c)" d="M36 36 18 46l10-18z"/>
+        <path fill="url(#d)" d="m28 28 18-10-10 18z"/>
+    </g>
+    <path d="M34 32a2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2 2 2 0 0 1 2 2" style="fill:#fff"/>
+</svg>

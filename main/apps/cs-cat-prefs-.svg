@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#e5e7eb"/>
+            <stop offset="1" stop-color="#d1d5db"/>
+        </linearGradient>
+    </defs>
+    <rect width="56" height="56" x="4" y="4" rx="12" style="stroke-width:1.111;fill:url(#a)"/>
+    <path d="M23.517 19.983h16.966C47.092 19.983 52.5 25.39 52.5 32s-5.408 12.017-12.017 12.017H23.517C16.908 44.017 11.5 38.61 11.5 32s5.408-12.017 12.017-12.017"/>
+    <linearGradient id="b" x1=".55" x2=".583" y1="-.909" y2=".055" gradientTransform="matrix(41 0 0 24.034 11.5 19.983)" gradientUnits="userSpaceOnUse">
+        <stop offset="0"/>
+        <stop offset="1" stop-color="#666"/>
+    </linearGradient>
+    <mask id="c" width="400%" height="400%" x="-200%" y="-200%">
+        <rect width="400%" height="400%" x="-200%" y="-200%" style="fill:#fff"/>
+        <path fill-opacity=".7" d="M23.517 19.983h16.966C47.092 19.983 52.5 25.39 52.5 32s-5.408 12.017-12.017 12.017H23.517C16.908 44.017 11.5 38.61 11.5 32s5.408-12.017 12.017-12.017"/>
+    </mask>
+    <path fill="url(#b)" fill-opacity=".7" d="M23.517 19.983h16.966C47.092 19.983 52.5 25.39 52.5 32s-5.408 12.017-12.017 12.017H23.517C16.908 44.017 11.5 38.61 11.5 32s5.408-12.017 12.017-12.017"/>
+    <path fill="url(#b)" fill-opacity=".7" stroke="#fff" stroke-linecap="square" stroke-miterlimit="3" stroke-opacity=".3" stroke-width="2" d="M23.517 19.983h16.966C47.092 19.983 52.5 25.39 52.5 32s-5.408 12.017-12.017 12.017H23.517C16.908 44.017 11.5 38.61 11.5 32s5.408-12.017 12.017-12.017Z" mask="url(#c)" vector-effect="non-scaling-stroke"/>
+    <circle cx="40.483" cy="32" r="8.483" fill="#fff" style="fill-opacity:.9" vector-effect="non-scaling-stroke"/>
+    <circle cx="40.483" cy="32" r="8.483" fill-opacity=".1" vector-effect="non-scaling-stroke"/>
+    <linearGradient id="d" x1=".492" x2=".538" y1="-.036" y2="1.025" gradientTransform="matrix(16 0 0 16 32.483 24)" gradientUnits="userSpaceOnUse" opacity=".66" style="opacity:.66">
+        <stop offset="0" style="stop-color:gray"/>
+        <stop offset="1" stop-color="#ccc"/>
+    </linearGradient>
+    <circle cx="40.483" cy="32" r="8" fill="url(#d)" style="opacity:.7" vector-effect="non-scaling-stroke"/>
+    <circle cx="23" cy="32" r="3" fill="#ef5755" vector-effect="non-scaling-stroke"/>
+    <linearGradient id="e" x1=".524" x2=".543" y1="-.228" y2="1.432" gradientTransform="matrix(6 0 0 6 20 29)" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-opacity=".5"/>
+        <stop offset="1" stop-color="#ef5755" stop-opacity="0"/>
+    </linearGradient>
+    <circle cx="23" cy="32" r="3" fill="url(#e)" vector-effect="non-scaling-stroke"/>
+</svg>

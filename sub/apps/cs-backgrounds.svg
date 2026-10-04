@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="b" x1="593.277" x2="509.89" y1="500.757" y2="473.12" gradientTransform="matrix(.87698 .00436 -.0047 .81373 -442.9 -344.489)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#132e51"/>
+            <stop offset=".449" stop-color="#132e51" style="stop-color:#1f4d8e;stop-opacity:1"/>
+            <stop offset=".745" stop-color="#132e51" style="stop-color:#173b69;stop-opacity:1"/>
+            <stop offset="1" stop-color="#2767b9"/>
+        </linearGradient>
+        <linearGradient id="a" x1="32" x2="32" y1="2" y2="62" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#82cdfb"/>
+            <stop offset="1" stop-color="#319af6"/>
+        </linearGradient>
+    </defs>
+    <circle cx="32" cy="32" r="30" style="stroke-linecap:round;fill-opacity:1;fill:url(#a)"/>
+    <path d="m61.273 38.559-8.017 5.515-6.52 1.39-5.293 1.567-6.894-1.385-9.56-2.939-9.708 2.875-4.18-2.549-6.242 1.744A30 30 0 0 0 32 62a30 30 0 0 0 29.273-23.441" style="opacity:1;fill:url(#b);stroke-width:1.12332"/>
+    <circle cx="14.704" cy="19.942" r="4" style="transform-box:fill-box;transform-origin:50% 50%;fill:#fff;fill-opacity:.9" transform="rotate(.003 -1116.756 101850.208)"/>
+</svg>

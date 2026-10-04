@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="b" x1="32" x2="32" y1="4" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#9ba6b0"/>
+            <stop offset="1" stop-color="#657481"/>
+        </linearGradient>
+    </defs>
+    <circle cx="32" cy="32" r="30" fill="#262626" vector-effect="non-scaling-stroke"/>
+    <linearGradient id="a" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(60 0 0 60 2 2)" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#fefce8" stop-opacity=".1"/>
+        <stop offset="1" stop-color="#1e1b4b" stop-opacity=".1"/>
+    </linearGradient>
+    <circle cx="32" cy="32" r="30" fill="url(#a)" vector-effect="non-scaling-stroke"/>
+    <circle cx="32" cy="32" r="28" fill="#0f172a" opacity=".5" vector-effect="non-scaling-stroke"/>
+    <path fill="#0ea5e9" fill-rule="evenodd" d="M18 22.167v-2.15L24.996 24v2.033L18 30.017v-2.154l5.269-2.835zM24.996 31h8.001v1.999h-8.001z"/>
+    <path d="M32 2c16.569 0 30 13.431 30 30S48.569 62 32 62 2 48.569 2 32 15.431 2 32 2m0 4C17.641 6 6 17.641 6 32s11.641 26 26 26 26-11.641 26-26S46.359 6 32 6" style="fill:url(#b);stroke-width:1;opacity:.5"/>
+</svg>

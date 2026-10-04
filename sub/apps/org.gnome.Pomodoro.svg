@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="82.884" x2="82.884" y1="-1.698" y2="58.302" gradientTransform="translate(-50.884 3.698)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#7d5555"/>
+            <stop offset="1" stop-color="#633b3b"/>
+        </linearGradient>
+    </defs>
+    <rect width="60" height="60" x="2" y="2" rx="30" style="fill:url(#a)"/>
+    <linearGradient id="b" x1=".503" x2=".503" y1=".095" y2=".947" gradientTransform="translate(11.992 12.051)scale(39.808)" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#f66"/>
+        <stop offset="1" stop-color="#e55995"/>
+    </linearGradient>
+    <circle cx="31.896" cy="31.955" r="19.904" fill="url(#b)" vector-effect="non-scaling-stroke"/>
+    <linearGradient id="c" x1="0" x2="1" y1=".5" y2=".5" gradientTransform="matrix(21.326 0 0 11.374 21.943 10.628)" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#14cc6f"/>
+        <stop offset="1" stop-color="#ffe100"/>
+    </linearGradient>
+    <path fill="url(#c)" d="m29.052 12.05 1.422-1.422c2.843 0 4.022.299 5.687 1.422 4.265 0 7.108 2.844 7.108 4.265-2.843 0-4.265-2.843-7.108-2.843 2.843 1.421 4.265 4.265 4.265 5.687-2.844 0-5.687-1.422-7.109-4.266-1.422 0-1.422 1.422-1.422 2.844v4.265c-1.89-1.422-2.843-2.843-2.843-7.109-4.265 0-5.687 1.422-7.109 2.844 0-3.782 2.844-5.687 7.109-5.687"/>
+    <path fill="#f9f9f9" d="M34.74 34.799c-.774.774-1.666 1.422-2.844 1.422a4.26 4.26 0 0 1-4.265-4.265c0-1.18.65-2.073 1.422-2.844 1.422-1.422 12.795-7.109 12.795-7.109s-5.687 11.374-7.109 12.795z"/>
+    <circle cx="31.896" cy="31.955" r="1.422" fill="#4d4d4d" vector-effect="non-scaling-stroke"/>
+</svg>
