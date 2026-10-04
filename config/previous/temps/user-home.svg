@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="32" x2="32" y1="13" y2="18" gradientUnits="userSpaceOnUse">
+            <stop offset="0" style="stop-color:#036;stop-opacity:.7"/>
+            <stop offset="1" style="stop-color:#036"/>
+        </linearGradient>
+        <linearGradient id="c" x1="32" x2="32" y1="12" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" style="stop-color:#fc9;stop-opacity:.1"/>
+            <stop offset="1" style="stop-color:#036;stop-opacity:.3"/>
+        </linearGradient>
+        <linearGradient id="b" x1="32" x2="32" y1="27" y2="51" gradientUnits="userSpaceOnUse">
+            <stop offset="0" style="stop-color:#036;stop-opacity:.3"/>
+            <stop offset="1" style="stop-color:#036;stop-opacity:.5"/>
+        </linearGradient>
+    </defs>
+    <path d="M8 13.08h48c3.31 0 6 2.69 6 6V54c0 3.31-2.69 6-6 6H8c-3.31 0-6-2.69-6-6V19.08c0-3.31 2.69-6 6-6" style="fill:#9cf;fill-rule:nonzero"/>
+    <path d="M24 24h38v-1c0-3.31-2.69-6-6-6H32c-2.72 0-4.72-4.99-7-5h-1z" style="fill-opacity:.2"/>
+    <path d="M8 13.08h48c3.31 0 6 2.69 6 6V54c0 3.31-2.69 6-6 6H8c-3.31 0-6-2.69-6-6V19.08c0-3.31 2.69-6 6-6" style="fill:url(#a);fill-rule:nonzero;fill-opacity:.4"/>
+    <path d="M2 18v36c0 3.31 2.69 6 6 6h48c3.31 0 6-2.69 6-6V24c0-3.31-2.69-6-6-6H32c-2.72 0-5.28-6-8-6H8c-3.31 0-6 2.69-6 6" style="fill:#9cf;fill-rule:nonzero"/>
+    <path d="M3 54h58v.52H3z" style="fill:#036;fill-opacity:.3"/>
+    <path d="M3 54.5h58v.52H3z" style="fill:#fff;fill-opacity:.5"/>
+    <path d="M31.99 25.5a.86.86 0 0 0-.608.25l-12.14 12.146a.858.858 0 0 0 1.214 1.214l1.231-1.231V49.53c0 .951.765 1.717 1.717 1.717h6.869v-6.868c0-.953.766-1.719 1.717-1.719s1.717.766 1.717 1.719v6.868h6.868c.952 0 1.718-.766 1.718-1.717V37.879l1.231 1.231a.859.859 0 1 0 1.214-1.214L32.597 25.75a.86.86 0 0 0-.607-.25m0 2.076 8.585 8.586V49.53h-5.151v-5.151a3.427 3.427 0 0 0-3.434-3.436 3.427 3.427 0 0 0-3.434 3.436v5.151h-5.152V36.162z" style="stroke-width:1;fill:url(#b)"/>
+    <path d="M2 18v36c0 3.31 2.69 6 6 6h48c3.31 0 6-2.69 6-6V24c0-3.31-2.69-6-6-6H32c-2.72 0-5.28-6-8-6H8c-3.31 0-6 2.69-6 6" style="fill:url(#c);fill-rule:nonzero"/>
+</svg>
