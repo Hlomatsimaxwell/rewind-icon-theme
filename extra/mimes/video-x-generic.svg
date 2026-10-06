@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="32" x2="32" y1="7.988" y2="56.011" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#525252"/>
+            <stop offset="1" stop-color="#262626"/>
+        </linearGradient>
+    </defs>
+    <rect width="56" height="48.023" x="4" y="7.988" rx="8" style="fill:url(#a)"/>
+    <path d="M56 45.08h-3v-4h3zm0-7.16h-3v-3.84h3zm-1.5 13c-.83 0-1.5-.67-1.5-1.5v-1.34h3v1.34c0 .83-.67 1.5-1.5 1.5M56 31.08h-3v-4h3zm0-7.15h-3v-3.85h3zm0-6.85h-3v-2.5c0-.82.68-1.5 1.5-1.5s1.5.68 1.5 1.5zm-48 28h3v-4H8zm0-7.16h3v-3.84H8zm1.5 13c.83 0 1.5-.67 1.5-1.5v-1.34H8v1.34c0 .83.67 1.5 1.5 1.5M8 31.08l3-.01v-3.99H8zm0-7.15 3-.01v-3.84H8zm0-6.85h3v-2.5c0-.82-.68-1.5-1.5-1.5s-1.5.68-1.5 1.5z" style="fill:#fff;fill-opacity:.3"/>
+    <path d="M24.815 22.226a.83.83 0 0 0-.815.832v17.883c0 .288.153.561.401.714.245.152.56.16.805.016l15.367-9.366a.837.837 0 0 0 .015-1.451q-.006-.006-.015-.01l-13.827-7.667-1.53-.848a.84.84 0 0 0-.401-.103" style="fill:#fff;fill-opacity:.8"/>
+</svg>

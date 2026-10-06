@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="a" x1="32" x2="32" y1="13" y2="18" gradientUnits="userSpaceOnUse">
+            <stop offset="0" style="stop-color:#002;stop-opacity:.8"/>
+            <stop offset="1" style="stop-color:#002"/>
+        </linearGradient>
+        <linearGradient id="b" x1="32" x2="32" y1="12" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0" style="stop-color:#ffd;stop-opacity:.1"/>
+            <stop offset="1" style="stop-color:#002;stop-opacity:.2"/>
+        </linearGradient>
+    </defs>
+    <rect width="58" height="48" x="3" y="12" rx="8" ry="8" style="fill:#93c5fd"/>
+    <rect width="58" height="48" x="3" y="12" rx="8" ry="8" style="fill-opacity:.3"/>
+    <rect width="60" height="44" x="2" y="15" rx="8" ry="8" style="fill-opacity:.25"/>
+    <rect width="58" height="48" x="3" y="12" rx="8" ry="8" style="fill:url(#a);mix-blend-mode:overlay;fill-opacity:.3"/>
+    <rect width="60" height="44" x="2" y="16" rx="8" ry="8" style="fill:#93c5fd"/>
+    <path d="M21.5 46.003v1.496c0 .833.672 1.5 1.502 1.5h18a1.494 1.494 0 0 0 1.498-1.5v-1.496H44v1.496a2.993 2.993 0 0 1-2.998 3h-18a2.995 2.995 0 0 1-3.002-3v-1.496zM32.002 28c.44 0 .789.337.789.753v13.184l5.362-5.081a.82.82 0 0 1 .762-.193.79.79 0 0 1 .561.529.72.72 0 0 1-.208.727l-6.705 6.364-.119.088-.07.034c-.026.021-.05.027-.076.042l-.118.029-.017.009a.87.87 0 0 1-.46-.038c-.027-.015-.051-.022-.077-.042l-.069-.034c-.039-.023-.077-.056-.12-.088l-6.705-6.364a.73.73 0 0 1 0-1.063.81.81 0 0 1 1.116 0l5.363 5.081V28.753a.77.77 0 0 1 .791-.753" style="fill-opacity:.25;mix-blend-mode:overlay"/>
+    <path d="M21.5 46.003v1.496c0 .833.672 1.5 1.502 1.5h18a1.494 1.494 0 0 0 1.498-1.5v-1.496H44v1.496a2.993 2.993 0 0 1-2.998 3h-18a2.995 2.995 0 0 1-3.002-3v-1.496zM32.002 28c.44 0 .789.337.789.753v13.184l5.362-5.081a.82.82 0 0 1 .762-.193.79.79 0 0 1 .561.529.72.72 0 0 1-.208.727l-6.705 6.364-.119.088-.07.034c-.026.021-.05.027-.076.042l-.118.029-.017.009a.87.87 0 0 1-.46-.038c-.027-.015-.051-.022-.077-.042l-.069-.034c-.039-.023-.077-.056-.12-.088l-6.705-6.364a.73.73 0 0 1 0-1.063.81.81 0 0 1 1.116 0l5.363 5.081V28.753a.77.77 0 0 1 .791-.753" style="fill-opacity:.25"/>
+    <rect width="60" height="48" x="2" y="12" rx="8" ry="8" style="fill:url(#b);isolation:isolate"/>
+</svg>
