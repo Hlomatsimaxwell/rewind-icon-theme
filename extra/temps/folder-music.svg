@@ -9,11 +9,11 @@
             <stop offset="1" style="stop-color:#002;stop-opacity:.2"/>
         </linearGradient>
     </defs>
-    <rect width="58" height="48" x="3" y="12" rx="8" ry="8" style="fill:#93c5fd"/>
+    <rect width="58" height="48" x="3" y="12" rx="8" ry="8" style="fill:#9cf"/>
     <rect width="58" height="48" x="3" y="12" rx="8" ry="8" style="fill-opacity:.3"/>
     <rect width="60" height="44" x="2" y="15" rx="8" ry="8" style="fill-opacity:.25"/>
     <rect width="58" height="48" x="3" y="12" rx="8" ry="8" style="fill:url(#a);mix-blend-mode:overlay;fill-opacity:.3"/>
-    <rect width="60" height="44" x="2" y="16" rx="8" ry="8" style="fill:#93c5fd"/>
+    <rect width="60" height="44" x="2" y="16" rx="8" ry="8" style="fill:#9cf"/>
     <path d="M31.79 27a.75.75 0 0 0-.79.75v14.33c-2.83-2.89-7.72-1.64-8.81 2.26-.94 3.35 1.58 6.66 5.06 6.66 2.9 0 5.25-2.35 5.25-5.25V34.77l8.03 2.47c.48.15.97-.21.97-.72v-3.79c0-1.64-1.08-3.1-2.65-3.58l-6.88-2.12zm.71 1.77 5.91 1.81c.94.29 1.59 1.17 1.59 2.16v2.77l-7.5-2.31zM27.25 42c2.07 0 3.75 1.68 3.75 3.75v.02c-.02 2.89-3.15 4.68-5.64 3.22-2.49-1.45-2.48-5.06.03-6.49.57-.33 1.21-.5 1.86-.5" style="fill-opacity:.25;mix-blend-mode:overlay"/>
     <path d="M31.79 27a.75.75 0 0 0-.79.75v14.33c-2.83-2.89-7.72-1.64-8.81 2.26-.94 3.35 1.58 6.66 5.06 6.66 2.9 0 5.25-2.35 5.25-5.25V34.77l8.03 2.47c.48.15.97-.21.97-.72v-3.79c0-1.64-1.08-3.1-2.65-3.58l-6.88-2.12zm.71 1.77 5.91 1.81c.94.29 1.59 1.17 1.59 2.16v2.77l-7.5-2.31zM27.25 42c2.07 0 3.75 1.68 3.75 3.75v.02c-.02 2.89-3.15 4.68-5.64 3.22-2.49-1.45-2.48-5.06.03-6.49.57-.33 1.21-.5 1.86-.5" style="fill-opacity:.25"/>
     <rect width="60" height="48" x="2" y="12" rx="8" ry="8" style="fill:url(#b);isolation:isolate"/>

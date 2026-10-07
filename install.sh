@@ -13,7 +13,7 @@ sky #7dd3fc
 taupe #aba09c
 violet #a5b4fc
 "
-inhex="#93c5fd"
+inhex="#9cf"
 
 is_hex() {
 	[[ "$1" =~ ^([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$ ]]
@@ -49,7 +49,7 @@ Usage: $0 [option]
 Options:
 
     -c [color|hex]  Colors folders by the given color.
-                    Example: -c sky (or -c d4d4d4)
+                    Example: -c sky (or -c 9cf)
                     Named colors:
                     amber blue mint red rose sky taupe violet
 
