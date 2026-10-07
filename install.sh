@@ -53,8 +53,6 @@ Options:
                     Named colors:
                     amber blue mint red rose sky taupe violet
 
-    -e              Adds the edited icons for the new set.
-
     -f  --full      Adds the cursor themes.
 
     -r  --rm        Removes the installed theme.
