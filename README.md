@@ -3,7 +3,7 @@
 For the default installation, simply run the following:
 
 ```
-git clone https://codeberg.org/mi7i/rewind.git
+git clone https://github.com/Hlomatsimaxwell/rewind-icon-theme
 cd rewind
 ./install.sh
 ```
